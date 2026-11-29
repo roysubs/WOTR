@@ -14,7 +14,7 @@ Unzip and run: **Java is included** (Windows, macOS Intel and Apple Silicon, Lin
 nothing else to install. One download, works on every system. Your old logs and saved games
 load exactly as before.
 
-**Download once, then it updates itself.** The game checks for a new version when it starts (and once a day while it is open) and offers it in a small window, never in the middle of a network game. Most updates are a **quick update of about 2 MB**: digitally signed, checked before use, and one click to restart onto the new version, with small card-text, picture and sound fixes riding along. Only when a version changes a lot of the game's pictures or sounds will it ask you for the full download again. It keeps its own built-in Java up to date too (**Help → Update bundled Java**), so security fixes such as the recent Java 21 one reach you without a new download.
+**Download once, then it updates itself.** The game checks for a new version when it starts (and once a day while it is open) and offers it in a small window, never in the middle of a network game. Most updates are a **quick update of a few MB**: digitally signed, checked before use, and one click to restart onto the new version, with small card-text, picture and sound fixes riding along. Only when a version changes a lot of the game's pictures or sounds will it ask you for the full download again. It keeps its own built-in Java up to date too (**Help → Update bundled Java**), so security fixes such as the recent Java 21 one reach you without a new download.
 
 *Releases marked "quick update" are the small automatic ones; new players should take the latest **Full** release (the button above).*
 
@@ -24,7 +24,7 @@ load exactly as before.
 
 Everything below is new in the Isengard Edition. Take the illustrated **Welcome Tour** (it opens from What's New, or **Help → New Features Tour**) for a walk through it.
 
-- **It updates itself.** The game checks for a new version at startup and once a day and offers it in a small window, never in the middle of a network game. Most updates are a **quick update of about 2 MB**, digitally signed and checked before use, with card-text, picture and sound fixes riding along; **Restart now** brings you straight back on the new version. The built-in Java keeps itself patched too, and double-clicking **wotr.jar** now works even if your computer's own Java is old: it reopens the game on its built-in Java.
+- **It updates itself.** The game checks for a new version at startup and once a day and offers it in a small window, never in the middle of a network game. Most updates are a **quick update of a few MB**, digitally signed and checked before use, with card-text, picture and sound fixes riding along; **Restart now** brings you straight back on the new version. The built-in Java keeps itself patched too, and double-clicking **wotr.jar** now works even if your computer's own Java is old: it reopens the game on its built-in Java.
 - **Four victory endings.** A Military Victory raises a painting of Barad-dûr (or, for the Free Peoples, Théoden facing the Witch-king's fell beast) out of the map while war-map arrows creep out to every Settlement that won it. A Ring Victory replays the whole journey: the Ring-bearers walk from the Shire to Rivendell and on along the way they really went to the Cracks of Doom. A Shadow Ring Victory ends with the Eye of Sauron. Each comes with about 17 seconds of music. Type **anim spmv**, **anim sprv**, **anim fpmv** or **anim fprv** to see them.
 - **The story so far, as a film.** Type **anim history** (or **anim replay**) and the board goes back to the start of the game, then every move slides along at a steady pace: crossed swords over each battle, banners as Nations go to war, the Eye on the Ring-bearers. Click the map to stop.
 - **The map moves.** Every Companion, Minion, Nazgûl and Eagle moved in an action leaves a trace until the action ends: flight arcs for Nazgûl and Eagles, walking routes with a circled step count that turns red past their Level, and a STOP sign on any Shadow Stronghold the route enters. A Nation going At War raises its banner over its lands; an Eye tile brings the red Eye to search over the Ring-bearers. **Separate...** in the Preview Pane shows where Companions may go. All of it can be turned off (View › Options › Map animations).
@@ -78,6 +78,54 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **No Java to install, on every system.** Built in, for Windows, macOS (Intel and Apple Silicon) and Linux. Download, unzip, run.
 - **Watch it, and tell its story.** Replays with a replay bar and Ira mode, the Chronicle written for you turn by turn, full statistics, and one Reference window for every rule and card (Ctrl+/).
 - **Fair play, locked down.** Both serious exploits from V8 are closed, and a tampered client still can't cheat you: dice and draws can't be steered, forged Corruption tiles are caught, your hand is sealed with a key only you hold, and anything a dishonest copy sends is refused and logged.
+
+---
+
+## One click for everything
+
+- **Click it, and the menu shows what you can do.** A character, or a row on the Kings, Lords, Factions, Treason or War of the Jewels window, opens a small menu: **Details for ...** (his card text, laid out like the printed card with coloured ability names) plus whatever is legal right now. **Shift+hover** shows the Tolkien lore. No right-clicks and no hidden key combinations
+- **Click a die to change it.** In the Preview Pane a plain click on a die opens its menu: its name and the face it shows, every face as a picture, and Roll this die. Select several dice of one kind and **Change Results** sets them all at once. A double-click still plays the die
+
+## Kings of Middle-earth, played for you
+
+- **Every Kings action lives on the Kings window.** Click a Sovereign for Awaken, a Corruption attempt, Corrupt, and the tile actions; click a Dark Chieftain to recruit him, with his card's conditions checked. A **?** button lists the Kings rules for this game's mix of expansions, and each side sees only its own actions
+- **Corruption the moment it happens.** When the tile the Shadow places brings a Sovereign to his Shadow Resistance, the Corrupt step opens at once, as the rules require
+- **Tile piles.** A Sovereign's Corruption tiles stack as a small pile with a count; hover it to fan them out
+- **The spare figures step aside.** Once a Sovereign is Awakened, Corrupted or eliminated, his other two figures go to the Casualties, and unused Sovereign figures sit at the bottom of the Force Pools
+- **New figures.** Dáin is a grey figure like the other Sovereigns, Awakened Sovereigns glow gold and Corrupted ones carry a dark, shadowy aura, so both stand out on the map
+
+## Recruit straight from the Force Pool
+
+- **Click a unit or character in the Force Pool** while a Muster die (or the Free Peoples' Will of the West) is being played, and pick from the legal places: Armies, Settlements, each character's own rules (Saruman, both Witch-kings, both Mouths, Gothmog, the Balrog, Elrond, Galadriel, the Dark Chieftains). **Rage of the Dunlendings** gets a picker of its own
+
+## Lore everywhere
+
+- **Every Event card has its lore** on Shift+hover, now including the Warriors replacements, Fate of Erebor, Treason of Isengard and the Sieges Heroic Feat card
+- **The Three Rings, the One Ring and the Eye.** Shift+hover Vilya, Nenya or Narya (on the map, in the ring dialog, in the Preview Pane), the Fellowship counter (the One Ring while hidden, the Eye of Sauron once revealed) and the Corruption counter
+
+## Dice you can read
+
+- **The roll in pictures and words.** When both sides have rolled, a banner shows every die face; type **ad-rolls** to see it again, or **ad-rolls 3** for turn 3. Under the familiar letter line, the log says the roll in words: "= 2x Eye, 1x Muster/Army, 1x Event"
+- **Faces by name.** Die changes are logged in words ("changes a Shadow Action Die from Eye to Muster/Army"), the line under the Preview Pane names a die's face (Free Faction Die (Play/Recruit)), and the Heroic Feat dice faces are named
+
+## Tutorials, rebuilt
+
+- **Every lesson rewritten**, plus a new First Game lesson. The expansion lessons put the real pieces on the map (Siege Towers, Catapults, Elrond, Galadriel, the Balrog, the Faction figures) in any game, and put them all away after. Drag-select any tutorial text to copy it
+
+## Battles and the Hunt
+
+- **The Mouth of Sauron** turns a Muster die into an Army die when he is used; **Gwaihir** carries a Companion as far as his card says
+- **Take Someone You Can Trust, Axe and Bow and the Horn of Gondor** apply themselves when played during the Hunt
+- **Smoother and tidier:** the Battle box and Hunt panel drag smoothly and never open together, Esc closes a finished battle and ends the action in one press, and the attacker can Advance after a retreat into a siege
+
+## Your settings, safe
+
+- **Settings survive a full update:** a new install starts with your volumes, layout, zoom and options. **View > Reset All Settings to Defaults** puts everything back, keeping your old settings to undo
+- **Quick updates reach older copies:** one in-game update now brings along the pictures and sounds changed over several full releases
+
+## The Chronicle
+
+- **Rewind the film** with a timeline strip and arrow keys, and the timeline stays hidden behind a button so it never spoils how long a game ran
 
 ---
 
