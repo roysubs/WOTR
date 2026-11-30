@@ -81,6 +81,30 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 
 ---
 
+## Play from the keyboard, or click: both work
+
+- **Battles from the chat line.** `att osg` starts a battle; `cc` lists your Combat cards and `cc2` chooses one; `c5`, `l3` and `p3` roll the Combat roll, Leader re-roll and a card's extra roll; `rt pel` retreats (or `rt` for a picker of the legal places); `adv` advances the whole Army (type it early and it waits, only on your screen, until the region is free); `advp` opens the Advance picker. Every word works the same with the Battle box open or with keyboard-first play.
+- **Rolls that count their hits.** Add the number to hit, `c5-5` or `l3-4`, and the client counts and logs the hits; with the Battle box open it colours that roll's dice by your number, on both screens.
+- **The Hunt in one word.** `h` makes the whole Hunt roll from the board (the dice, the number to hit, the re-rolls, Uglúk included), re-rolls the misses, and on a success draws the Hunt tile. `h32-5` sets it yourself.
+- **Keyboard-first play.** What used to be "old-school play" is now **View › Toggle keyboard-first play**: no boxes or animations, the chat words for everything.
+
+## Effective luck
+
+- **How much your luck mattered.** A new **Effective luck** tab in Statistics: in battles a hit only counts if the enemy Army could still take it (a Regular one hit, an Elite two), so five 6s against one Regular are one useful hit; in the Hunt only success counts. Each side's figure is what its rolls achieved against what the same rolls achieve on average, worked out from the exact odds.
+- **Every roll in the right bucket.** Rolls made with the Battle and Hunt boxes or the chat words are labelled Combat (by phase) or Hunt, so the luck charts split them correctly; Combat cards with a fixed effect (Valour, Desperate Battle, Advantageous Position and more) set the number to hit by themselves.
+
+## Tutorials for every player
+
+- **Two lessons for experienced players.** **Keyboard First** (for longtime Java client players: every battle and Hunt word, and why they keep your statistics right) and **Playing Solo** (both sides yourself, the quick start, the client switching sides for you). Both point new players to Your First Game.
+- **The side panel, shown.** Using This Client now covers the hand tabs, your hand of cards, the turn button and the controls row, with a ring on each part as the lesson talks about it.
+- **Lesson to lesson.** Leaving a lesson returns you to the list with the next one highlighted, and the arrow keys carry on into the next (or previous) lesson.
+
+## More small things
+
+- **Toggle Board Tooltips** (View menu) turns off the tips over map regions and Armies; Shift+hover lore keeps working.
+- **The base game's Elven Rings** have their Shift+hover lore too: they are Vilya, Nenya and Narya.
+- **The Almanac view toggles**: click the big card (or its Palantír) again to close it; the arrow keys always flip cards, even with the Almanac open.
+
 ## The Treason of Isengard v3.0
 
 - **Rafamir's v3.0 beta, in full.** The new and revised Event cards, the three Turn Zero cards on the table, the Gollum tile in the Hunt Pool, the reworked Saruman, Treebeard and Gollum, and the newcomers Gríma, Éowyn and Faramir, all with their v3 character cards.
