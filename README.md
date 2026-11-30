@@ -81,6 +81,34 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 
 ---
 
+## The Treason of Isengard v3.0
+
+- **Rafamir's v3.0 beta, in full.** The new and revised Event cards, the three Turn Zero cards on the table, the Gollum tile in the Hunt Pool, the reworked Saruman, Treebeard and Gollum, and the newcomers Gríma, Éowyn and Faramir, all with their v3 character cards.
+- **Gríma, False Counsellor, on his tableau.** After the Shadow's roll a picker puts Gríma on Meduseld, Edoras or Orthanc; his figure sits on the card's circle, and his influence is enforced: Rohan's political advance held, Event recruits in Edoras refused, the round 1 Combat card barred, until Rohan goes to war.
+- **The Orthanc Die.** Saruman brings it in with a golden moment; it is refused in the Hunt Box unless Saruman's Ambition sends it there on its Eye, and Many Eyes in His Service raises the Hunt minimum to two.
+- **Every new card checked and played.** Each card's play condition is checked, and the effects are handled: Argonath to the Sea's protection, Gathering of Wolves and Orcs, The Silent Watchers, Laid Bare to the Enemy, We Could Help Ourselfs, A Mighty Shot and more, with the Turn Zero cards discarded at the right moment.
+- **The characters' abilities.** Saruman enters Orthanc with an Isengard Elite, Gollum, Gangrel Creature brings his tile and his Slinker and Stinker sides, Treebeard rolls his Ra-hoom-rah! dice, and with Kings, Lords or Warriors the combined rules apply.
+- **Both optional rules, as New Game boxes.** Saruman's Many Guises, and **What Has It Got In Its Pocketses?**: each side draws one regular Character card and two of the new ones, keeps one, removes one and shuffles one back, all sealed online like every draw.
+- **Lore and rules on the Isengard card.** A **?** shows the Treason rules with this game's other expansions, and Shift+hover gives the lore of every row and of 15 new cards.
+
+## Nearly every card does its own work
+
+- **Free Peoples cards.** The healing cards, Athelas, the Mirror of Galadriel, the Political steps, The Eagles Are Coming!, The Ents Awake, Help Unlooked For in the Battle box, Spirit of Mordor and more, each with a banner on both screens saying what happened.
+- **Shadow cards.** Morgul Wound, Candles of Corpses, Return to Valinor, Nazgûl Search and Strike, Denethor's Folly, Grond, Dreadful Spells, Flocks of Crebain, A New Power Is Rising and The Lore of the Elven Rings.
+- **The Lidless Eye, your choice.** Your unused Action dice appear by face: click up to three and they turn to Eyes and fly into the Hunt Box, and the log says which faces you gave up.
+
+## New moments on the map
+
+- **A new die, shown.** When Gandalf the White, Aragorn, the Witch-king, the Mouth of Sauron, Saruman, the Balrog or Gothmog brings a die, it floats up over him in a golden glow, and the first Ruler and Faction dice get their own moment.
+- **The Day Without Dawn** sends an ash cloud from Mount Doom over the Will of the West dice it takes, and dice flying onto the table land before they appear.
+- **The Mark of the White Hand.** When Helm's Deep becomes an Isengard Stronghold, it takes Isengard's yellow border and its Stronghold frame turns Shadow red.
+
+## Small things that make a difference
+
+- **Click the big card for the Almanac.** A click on the card in the Preview Pane, or the Palantír under the card zoom, opens it in the Almanac; click again to close it.
+- **Pop out the floating cards.** A button on each floating card (Kings, Factions, Keepers and Minions, Isengard...) moves it into its own window that can sit outside the game: ideal on an ultrawide or second screen, and remembered.
+- **Banners out of the way.** Click the big centre banner (Both sides have rolled, event banners) to send it away.
+
 ## One click for everything
 
 - **Click it, and the menu shows what you can do.** A character, or a row on the Kings, Lords, Factions, Treason or War of the Jewels window, opens a small menu: **Details for ...** (his card text, laid out like the printed card with coloured ability names) plus whatever is legal right now. **Shift+hover** shows the Tolkien lore. No right-clicks and no hidden key combinations
