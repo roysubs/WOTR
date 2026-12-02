@@ -93,6 +93,42 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **How much your luck mattered.** A new **Effective luck** tab in Statistics: in battles a hit only counts if the enemy Army could still take it (a Regular one hit, an Elite two), so five 6s against one Regular are one useful hit; in the Hunt only success counts. Each side's figure is what its rolls achieved against what the same rolls achieve on average, worked out from the exact odds.
 - **Every roll in the right bucket.** Rolls made with the Battle and Hunt boxes or the chat words are labelled Combat (by phase) or Hunt, so the luck charts split them correctly; Combat cards with a fixed effect (Valour, Desperate Battle, Advantageous Position and more) set the number to hit by themselves.
 
+## Luck you can see
+
+- **Luck so far, any time.** Type `luck-rolls` for a banner with each side's battle and Hunt luck this game: every battle die against the average, and the hits that really counted. It stays until you click it, and the same summary opens when a game ends, with buttons to watch the game back or open the full Statistics.
+- **The Action Dice banner tells the whole story.** Dice already used are faded, and the dice the Shadow put in the Hunt Box before the roll are shown first.
+
+## Rules the client now checks
+
+- **Politics at the end of the action,** as the rules say: an attacked Nation moves on the Political Track once the action ends, so a battle is decided before a Nation goes to war.
+- **Armies and Characters move by the rules.** An Army moved with a Character die needs a Leader, Nazgûl or Character with it; Nazgûl and Minions flying alone never enter a Free Peoples Stronghold that is not besieged. Each gets a notice with Back out, or Keep it when a card allows.
+- **The Hunt Allocation by hand** keeps to the maximum (one die per Companion), and a Lesser Minion, Faction or Ruler die is always rolled, never allocated.
+- **Wormtongue** lets any appropriate Companion activate Rohan, Merry and Pippin included, and an attack on Edoras or Helm's Deep activates it too.
+- **Dice stay on their own side,** an Elven Ring changing a die is asked for (or not), and **Worn with Sorrow and Toil** offers the Shadow its choice of discard in Comfortable rules.
+
+## The Will of the West, in one menu
+
+- **Click a Will of the West die on Current Action** and a menu lists what it can do right now, in every expansion: bring in Gandalf the White or Aragorn, discard The Palantír of Orthanc, Denethor's Folly, The Lore of the Elven Rings, Huge and Horrible or Treason's Misty Passes Shut, or make the Lords Balrog inactive. What cannot be done yet is greyed out with the reason.
+- **Click an Elven Ring on the map** to use it, the Keeper's ability or the base ring as you choose.
+
+## History, bookmarks and saves
+
+- **Click a Chronicle line** in Statistics to see that moment on the board, or to open the full log replay paused right there: ideal for a judge or a game review.
+- **Bookmarks.** Name the moments that matter; they live in a small file beside the log, never in the log itself. **Zip with bookmarks** puts a game, its bookmarks and its stats in one file to send, and Load Game opens it directly.
+- **One Load Game, one Save Game** in the File menu (Ctrl+L, Ctrl+S), the old file dialogs a button away.
+
+## Online and on the map
+
+- **Board check.** At the end of every action the two clients quietly compare their boards and offer Synchronize if they ever differ.
+- **Point and plan.** `ping dale` flashes Dale on both screens; `plan` draws a route only you can see.
+- **Fallen heroes, one at a time.** Each "has fallen" scene plays in turn, and a figure that brought a die shows it greyed and crossed out: not recovered next turn.
+- **New since you last played.** After an update, What's New shows only what is new since the version you last ran.
+
+## Treason of Isengard 3.1
+
+- **Rafamir's latest cards,** the corrected Turn Zero cards and the Kings Gríma tableau; Saruman brings the **Orthanc Die**, the **Gollum tile** works as its own tile, and the Isengard card has rows for the Orthanc Die and Gollum Tile reference cards.
+- **Many Guises** is discarded with a Character die when Gandalf the White finds Saruman, as the card says.
+
 ## Tutorials for every player
 
 - **Two lessons for experienced players.** **Keyboard First** (for longtime Java client players: every battle and Hunt word, and why they keep your statistics right) and **Playing Solo** (both sides yourself, the quick start, the client switching sides for you). Both point new players to Your First Game.
