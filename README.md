@@ -20,6 +20,23 @@ load exactly as before.
 
 ---
 
+## Warriors of Middle-earth: Factions, Ships and Spiders
+
+- **Bring your Factions into play and recruit them** from the Factions window, the figures in reinforcements or Strider, with the die checked for you; the Dead Men are raised with their Companions, and the Stone of Erech figures count
+- **Each Faction speaks as it enters play,** and a card that adds to a Faction's starting setup holds the figures until it does
+- **Ships of Great Draught, planned on the map:** choose two moves or a move and attack; reach rings, routes and targets are drawn in red and yellow, and both players see the route until End Action
+- **The Craft of Shelob, Evil Things and Children of Ungoliant** open a window before the card is played, so you see what it will do
+- **Paths of the Dead** are traced as a dotted line through the mountains to Erech, and the Faction counts on the map are easier to read
+- **The Hunt window counts Sméagol** as a casualty you may take
+
+## Tidier moves and tours
+
+- **Track counters stay on their tracks,** and Army pieces stay off them
+- **French and Dutch tours fully translated,** the tutorials window follows your tutorial language, you can change it inside a lesson, and Left / Right page through the tour
+- **See the Treason of Isengard option cards** from the (i) buttons in the New Game window
+
+---
+
 ## The big ones
 
 Everything below is new in the Isengard Edition. Take the illustrated **Welcome Tour** (it opens from What's New, or **Help → New Features Tour**) for a walk through it.
