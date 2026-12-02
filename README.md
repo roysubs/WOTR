@@ -128,6 +128,9 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 
 - **Rafamir's latest cards,** the corrected Turn Zero cards and the Kings Gríma tableau; Saruman brings the **Orthanc Die**, the **Gollum tile** works as its own tile, and the Isengard card has rows for the Orthanc Die and Gollum Tile reference cards.
 - **Many Guises** is discarded with a Character die when Gandalf the White finds Saruman, as the card says.
+- **Click the Orthanc Die or Gollum Tile row** for its reference card in the Preview Pane, with a formatted text version under Details.
+- **North and South Dunland start empty,** as Rafamir intends; their Isengard Regulars wait in the Reinforcements.
+- **Faramir, Treebeard and Éowyn** sit at the top of the Force Pool, just after the dice.
 
 ## Tutorials for every player
 
