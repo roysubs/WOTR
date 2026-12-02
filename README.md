@@ -93,7 +93,9 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 ## Tutorials for experienced players
 
 - **New: The Battle and Hunt Boxes.** How the two boxes run a battle or a Hunt in a few clicks: they open themselves, work out the dice, the number to hit and the re-rolls, step both players through in order, tidy the cards away and label every roll for your statistics.
-- **Keyboard First, The Battle and Hunt Boxes and Playing Solo** are now in Chinese, Deutsch, Dutch, French, Italiano, Russian and Spanish.
+- **Every tutorial in your language:** all eighteen are now in Chinese, Deutsch, Dutch, French, Italiano, Russian and Spanish.
+- **Pick the tutorials' language** at the top of the Tutorials window: play on an English board and learn in your own language. Buttons are named as you see them, with the translation alongside.
+- **Help › Tutorials...** is now the first item in the Help menu: the visual tutorials on the live board are the best way in.
 
 ## Play from the keyboard, or click: both work
 
