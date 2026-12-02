@@ -88,6 +88,12 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **Or click, then right-click.** Click your Army and every enemy Army it can attack flashes; right-click one to attack.
 - **Click anything for what it can do.** A Will of the West die lists every use open to it; a die changes face or rolls; an Elven Ring is used; Saruman with a Muster die offers the Voice of Saruman; a character shows its details and actions; a Political counter advances. Only what is legal is offered.
 - **The New Features Tour** (Help menu) opens with these, and the Keyboard First and Playing Solo tutorials cover them too.
+- **Click the die in Current Action** on the map for the same menu as in the Preview Pane: a Will of the West leads with everything it can do.
+
+## Tutorials for experienced players
+
+- **New: The Battle and Hunt Boxes.** How the two boxes run a battle or a Hunt in a few clicks: they open themselves, work out the dice, the number to hit and the re-rolls, step both players through in order, tidy the cards away and label every roll for your statistics.
+- **Keyboard First, The Battle and Hunt Boxes and Playing Solo** are now in Chinese, Deutsch, Dutch, French, Italiano, Russian and Spanish.
 
 ## Play from the keyboard, or click: both work
 
@@ -132,6 +138,8 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **Board check.** At the end of every action the two clients quietly compare their boards and offer Synchronize if they ever differ.
 - **Point and plan.** `ping dale` flashes Dale on both screens; `plan` draws a route only you can see.
 - **Fallen heroes, one at a time.** Each "has fallen" scene plays in turn, and a figure that brought a die shows it greyed and crossed out: not recovered next turn.
+- **Smooth floating cards:** dragging the Kings, Isengard, Factions and other cards, and Whisperings, is silky again (about ten times less work per frame).
+- **The Hunt Box always shows every die,** even when several are moved in at once.
 - **New since you last played.** After an update, What's New shows only what is new since the version you last ran.
 
 ## Treason of Isengard 3.1
@@ -142,6 +150,8 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **North and South Dunland start empty,** as Rafamir intends; their Isengard Regulars wait in the Reinforcements.
 - **Faramir, Treebeard and Éowyn** sit at the top of the Force Pool, just after the dice.
 - **The character cards show at a sensible size** in the Preview Pane, the same as the Kings of Middle-earth cards.
+- **Gríma's Whisperings floats with the cards:** click it or a Kings / Isengard card to bring that one to the front, drag it by its title bar, or pop it out into its own window (a second screen too).
+- **Clearer thumbnails** for I Walked in This Land, Misty Passes Shut and Wormtongue: just the title, larger.
 
 ## Tutorials for every player
 
