@@ -81,6 +81,14 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 
 ---
 
+## Move, attack and click: the mouse does it all
+
+- **Drag to move.** Press on your Army and drag it: the region under the mouse lights up along its border, and letting go moves it there with every check a move makes.
+- **Drag onto the enemy to attack.** Drop your Army on an adjacent enemy Army and the battle opens; your Army stays put.
+- **Or click, then right-click.** Click your Army and every enemy Army it can attack flashes; right-click one to attack.
+- **Click anything for what it can do.** A Will of the West die lists every use open to it; a die changes face or rolls; an Elven Ring is used; Saruman with a Muster die offers the Voice of Saruman; a character shows its details and actions; a Political counter advances. Only what is legal is offered.
+- **The New Features Tour** (Help menu) opens with these, and the Keyboard First and Playing Solo tutorials cover them too.
+
 ## Play from the keyboard, or click: both work
 
 - **Battles from the chat line.** `att osg` starts a battle; `cc` lists your Combat cards and `cc2` chooses one; `c5`, `l3` and `p3` roll the Combat roll, Leader re-roll and a card's extra roll; `rt pel` retreats (or `rt` for a picker of the legal places); `adv` advances the whole Army (type it early and it waits, only on your screen, until the region is free); `advp` opens the Advance picker. Every word works the same with the Battle box open or with keyboard-first play.
@@ -103,7 +111,8 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **Politics at the end of the action,** as the rules say: an attacked Nation moves on the Political Track once the action ends, so a battle is decided before a Nation goes to war.
 - **Armies and Characters move by the rules.** An Army moved with a Character die needs a Leader, Nazgûl or Character with it; Nazgûl and Minions flying alone never enter a Free Peoples Stronghold that is not besieged. Each gets a notice with Back out, or Keep it when a card allows.
 - **The Hunt Allocation by hand** keeps to the maximum (one die per Companion), and a Lesser Minion, Faction or Ruler die is always rolled, never allocated.
-- **Wormtongue** lets any appropriate Companion activate Rohan, Merry and Pippin included, and an attack on Edoras or Helm's Deep activates it too.
+- **Wormtongue** lets any appropriate Companion activate Rohan, Merry and Pippin included, and a real attack on Edoras or Helm's Deep activates it too (walking into an empty one does not).
+- **Lure of the Ring** counts Sméagol at the highest Level in the Fellowship, and a Back out's return is never flagged again on the opponent's screen.
 - **Dice stay on their own side,** an Elven Ring changing a die is asked for (or not), and **Worn with Sorrow and Toil** offers the Shadow its choice of discard in Comfortable rules.
 
 ## The Will of the West, in one menu
@@ -116,6 +125,7 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **Click a Chronicle line** in Statistics to see that moment on the board, or to open the full log replay paused right there: ideal for a judge or a game review.
 - **Bookmarks.** Name the moments that matter; they live in a small file beside the log, never in the log itself. **Zip with bookmarks** puts a game, its bookmarks and its stats in one file to send, and Load Game opens it directly.
 - **One Load Game, one Save Game** in the File menu (Ctrl+L, Ctrl+S), the old file dialogs a button away.
+- **Bookmarks stay on their line** even when earlier Chronicle lines are folded away, and a zip is never written over an older one.
 
 ## Online and on the map
 
@@ -131,6 +141,7 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **Click the Orthanc Die or Gollum Tile row** for its reference card in the Preview Pane, with a formatted text version under Details.
 - **North and South Dunland start empty,** as Rafamir intends; their Isengard Regulars wait in the Reinforcements.
 - **Faramir, Treebeard and Éowyn** sit at the top of the Force Pool, just after the dice.
+- **The character cards show at a sensible size** in the Preview Pane, the same as the Kings of Middle-earth cards.
 
 ## Tutorials for every player
 
