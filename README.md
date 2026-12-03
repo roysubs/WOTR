@@ -20,6 +20,18 @@ load exactly as before.
 
 ---
 
+## 3 and 4 player team games
+
+- **Two players a side, or one against two.** **Multiplayer → Host a Team Table (3-4p)** gives you a table code; the others choose **Join a Team Table** and type it. Gondor and Rohan against the Witch-king and Saruman, each with their own Nations
+- **The client keeps the table:** the Leading Player and the order of play, each player's own hand (your partner's cards face down to you, a coloured dot on every card), fair dice answered by the other team, and who may move what
+- **Come back any time:** drop out and join again to take your own seat back; load a saved team game and host it, and the others are switched to the right game as they join
+- **Choose your seat, or just watch:** the Join form has a Seat box for the seat you agreed on, and **Watch only** asks the host to let you follow the game (watchers see the board and chat, never a hand)
+- **Voice for the whole table:** with voice on, everyone at the table hears everyone, as round a real table
+- **Shared hands sorted by player:** your partner's cards and yours each sit together, Gondor's before Rohan's, the Witch-king's before Saruman's
+- **Lords of Middle-earth and Kings of Middle-earth at a table:** the Gondor player chooses the Elven Ring as the Lords rules say, and in a Kings Corruption attempt the Shadow player taking the action draws the tiles
+- **New tutorial, 3 and 4 Player Games** (Help → Tutorials): everything you need for a team game in three minutes
+- **New, so tell us what goes wrong:** report it at [Issues](../../issues) with what happened and a **File → Save Now** log
+
 ## Warriors of Middle-earth: Factions, Ships and Spiders
 
 - **Bring your Factions into play and recruit them** from the Factions window, the figures in reinforcements or Strider, with the die checked for you; the Dead Men are raised with their Companions, and the Stone of Erech figures count
@@ -28,6 +40,8 @@ load exactly as before.
 - **The Craft of Shelob, Evil Things and Children of Ungoliant** open a window before the card is played, so you see what it will do
 - **Paths of the Dead** are traced as a dotted line through the mountains to Erech, and the Faction counts on the map are easier to read
 - **The Hunt window counts Sméagol** as a casualty you may take
+- **Advance and Retreat know the Factions:** Dead Men, Ents and Eagles stay (shown greyed); Dunlendings and Spiders may advance and must retreat with their Army, and fall with it; Corsairs may go or stay, only where they may sail. At most 5 Corsairs or 3 Dunlendings in a region
+- **Special dice recruit:** a Muster on a Keeper, Lesser Minion or Kings Ruler die opens the recruit menus like an Action die, brings a Faction into play and triggers The Stone of Erech
 
 ## Tidier moves and tours
 
@@ -63,7 +77,7 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **Voice chat built in.** Push-to-talk on F6 or open mic, each player's own choice; the mic turns green only once voice really connects, and hovering it shows your opponent's mode.
 - **Your shortcuts, by mouse.** The Preview Pane offers buttons where they apply: Upgrade / Downgrade, Flip, Random Companion, WWSAT discard and Use Ring (click the Elven Ring label to see the rings together). The turn button reads END ACTION while your die is in play, and a Palantír beside the mic opens the Event Cards.
 - **Hear a card.** A small ♪ button in the Card View plays the card's sound clips in order, only on your computer.
-- **Any character's card in one click.** Ctrl+Shift+click a Companion or Minion in the Preview Pane and his Character card appears, word for word as printed, with his Level, Leadership and Action die. Every card of the base game and Lords of Middle-earth, plus Treebeard and Treason of Isengard's own reworked cast, and it follows the figure: Strider or Aragorn, Gandalf the Grey or the White, Sméagol or Gollum, a Captain or a Champion.
+- **Any character in one click.** Ctrl+Shift+click a Companion or Minion in the Preview Pane for their Level, Leadership, Action die and a short summary of their abilities.
 - **Character musters by the rules.** Saruman, both Witch-kings, both Mouths of Sauron, the Balrog, Gothmog, Gandalf the White, Elrond and Galadriel are checked the moment they enter play, with a one-click Take him back or Move him. Strider, Dúnadan's Guide die goes to the Fellowship Box as the card says.
 - **The Fellowship phase, guided.** The FELLOWSHIP button declares the Fellowship and applies the healing and Nation activation for you, marks the farthest regions it can reach (or healing places, or the way to Mordor) as dots, borders or whole regions, offers **Enter Mordor** at Morannon or Minas Morgul, and on turn 1 lets you choose the turn 1 Guide.
 - **The Guide is always right.** Whenever the Fellowship is left without a Guide, a picker shows each Companion with their Level and only the highest Level can be chosen. Gollum steps in by himself, Sméagol is always the Guide as his card says, and **We Shall Get It** enters play whenever he leaves, except when Gollum replaces him. AD ROLL waits until the Guide is right.
@@ -214,7 +228,8 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 
 ## One click for everything
 
-- **Click it, and the menu shows what you can do.** A character, or a row on the Kings, Lords, Factions, Treason or War of the Jewels window, opens a small menu: **Details for ...** (his card text, laid out like the printed card with coloured ability names) plus whatever is legal right now. **Shift+hover** shows the Tolkien lore. No right-clicks and no hidden key combinations
+- **Click it, and the menu shows what you can do.** A character, or a row on the Kings, Lords, Factions, Treason or War of the Jewels window, opens a small menu: **Details for ...** (a short summary, laid out like the printed card with coloured ability names) plus whatever is legal right now. **Shift+hover** shows the Tolkien lore. No right-clicks and no hidden key combinations
+
 - **Click a die to change it.** In the Preview Pane a plain click on a die opens its menu: its name and the face it shows, every face as a picture, and Roll this die. Select several dice of one kind and **Change Results** sets them all at once. A double-click still plays the die
 
 ## Kings of Middle-earth, played for you
@@ -622,8 +637,6 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 A taste of what is next, built and being finished, not playable in this build yet:
 - **War of the Jewels (beta).** hekmo's original fan scenario: the War of the Ring system taken back to the First Age, the wars of the Silmarils across Beleriand. The board, the armies, the Champions and Shadow Minions with their cards, and the four event decks are all in; still beta.
 - **Treason of Isengard 3.0 (pre-release).** Rafamir's expansion, with Gríma, his Whisperings, the new cards and the on-table tableau already in the client; the last details are being settled with Rafamir.
-- **3 and 4 player team games.** Real multiplayer, two players a side, built the proper server-client way: one authoritative host, the others join. Switched off until it is rock solid.
-- **Voice chat in the client.** Talk to your opponent as you play, carried over the same networking. In progress.
 
 ---
 
