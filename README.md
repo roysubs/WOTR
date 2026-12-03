@@ -24,7 +24,7 @@ load exactly as before.
 
 - **Bring your Factions into play and recruit them** from the Factions window, the figures in reinforcements or Strider, with the die checked for you; the Dead Men are raised with their Companions, and the Stone of Erech figures count
 - **Each Faction speaks as it enters play,** and a card that adds to a Faction's starting setup holds the figures until it does
-- **Ships of Great Draught, planned on the map:** choose two moves or a move and attack; reach rings, routes and targets are drawn in red and yellow, and both players see the route until End Action
+- **Ships of Great Draught, planned on the map:** choose two moves or a move and attack; reach rings, routes and targets are drawn in red and yellow, a Corsair ship sails each route before the Army moves, and both players see the route until End Action
 - **The Craft of Shelob, Evil Things and Children of Ungoliant** open a window before the card is played, so you see what it will do
 - **Paths of the Dead** are traced as a dotted line through the mountains to Erech, and the Faction counts on the map are easier to read
 - **The Hunt window counts Sméagol** as a casualty you may take
