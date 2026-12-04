@@ -223,7 +223,7 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 ## Small things that make a difference
 
 - **Click the big card for the Almanac.** A click on the card in the Preview Pane, or the Palantír under the card zoom, opens it in the Almanac; click again to close it.
-- **Pop out the floating cards.** A button on each floating card (Kings, Factions, Keepers and Minions, Isengard...) moves it into its own window that can sit outside the game: ideal on an ultrawide or second screen, and remembered.
+- **Pop out the floating cards.** A button on each floating card (Characters, Kings, Factions, Isengard...) moves it into its own window that can sit outside the game: ideal on an ultrawide or second screen, and remembered.
 - **Banners out of the way.** Click the big centre banner (Both sides have rolled, event banners) to send it away.
 
 ## One click for everything
