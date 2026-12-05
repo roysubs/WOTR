@@ -20,6 +20,25 @@ load exactly as before.
 
 ---
 
+## Getting it started on a new computer
+
+- **If it will not start, open START HERE - if the game will not start.html** in the game folder. It has the steps for your computer, with commands already filled in with your folder, ready to copy and paste
+- **macOS may block it the first time** ("Apple could not verify"): the download is not signed by Apple. That page shows the way past it
+- **Mac and Linux downloads keep the launchers runnable,** and the launchers say why when the game cannot start
+
+## Treason of Isengard on the map
+
+- **29 new animations for the Treason cards and figures,** on both screens: Mighty Shot's falling Nazgûl, the Riders of the Mark, Baruk Khazâd!, Samwise, the Silent Watchers, Laid Bare, the Gathering of Wolves and Orcs, Gríma's Whisperings, Éowyn, Faramir, Treebeard, Saruman striding into Orthanc and more
+- **Some stay while their card is on the table:** Where the Grey Ships Lie draws sea lanes round the coast from the Grey Havens, Feeding the Fires hangs smoke over Fangorn, and under Many Guises selecting Saruman rings every region he can reach
+- **Gollum, Gangrel Creature slinks** with a trail of creeping eyes. Type **anim toi all** to watch every one
+- **Network games:** the Hunt box now always opens on both screens (it could fail in Mordor after a casualty changed the Guide). On a Mac, the launcher now makes the bundled Java runnable after a fresh download
+
+## War of the Jewels: a sandbox for designers
+
+- **Try changes without touching the game's files.** Put a changed card, board or set-up file in **woj/sandbox**, under the same folders and name as in **woj**, and it lies over the original. Type **woj reload** to see it, **woj sandbox** to list it, **woj sandbox off** to go back to the standard game
+- **Two players stay in step:** on connecting, the two sandboxes are compared and both screens name any difference. **woj push** offers yours to your opponent, who sees the file list and chooses
+- **Never mistaken for the real thing:** SANDBOX in the window title, a notice on both screens and a line in the game log
+
 ## 3 and 4 player team games
 
 - **Two players a side, or one against two.** **Multiplayer → Host a Team Table (3-4p)** gives you a table code; the others choose **Join a Team Table** and type it. Gondor and Rohan against the Witch-king and Saruman, each with their own Nations
