@@ -514,6 +514,7 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 ## Updates, the safe way
 
 - **Jar-only auto-update:** fetch just the new program, verified by SHA-256 and only with your say-so, then relaunch
+- **Full updates install themselves:** one click downloads the new version into its own folder beside the old one, carries your settings, logs and saved games across, and restarts into it
 - Help goes amber when a newer version is out; **Check for updates at startup** is yours to switch off
 
 ## The client watches the rules for you
