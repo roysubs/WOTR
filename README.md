@@ -26,6 +26,21 @@ load exactly as before.
 - **macOS may block it the first time** ("Apple could not verify"): the download is not signed by Apple. That page shows the way past it
 - **Mac and Linux downloads keep the launchers runnable,** and the launchers say why when the game cannot start
 
+## The Wastes of the Witch-king (beta)
+
+- **Vanali's fan expansion, new in the client:** Eriador comes alive, with Círdan, Halbarad, a new Strider, Dúnadan, the Witch-king, King of Angmar, Sharkey and the Last Prince, new Event cards, and Barrows. Find it under **New Game → Variants**, just above Treason of Isengard, with Lords, Warriors, Kings, Sieges, Cities and Éowyn each optional
+- **Two new Factions on the Factions window:** the Rangers of the North and the Barrow-wights, with their own figures, Event and Call to Battle cards, entry conditions and recruiting (with Warriors of Middle-earth). Their card effects are carried out by hand for now
+- **Angmar rises on the map** when its King is recruited, and a **Wastes** window holds every card and the rules, so you can read them during play
+
+## War of the Dwarves and Orcs (beta)
+
+- **A new game on its own New Game tile,** a fan expansion for the Battle of the Five Armies: the wars of 2793 to 2799 on a tall hex map, with the tunnels and caves inside the mountains
+- **A playable table:** the starting set-up on the map, the generals as figures, both Tactical decks and the Event deck, the Fate and Year tracks, and the rules in the **?** menu. The rules are not enforced yet
+
+## All the cards, during play
+
+- **See every card an expansion adds** from its floating window: Treason of Isengard, The Fate of Erebor and The Wastes of the Witch-king
+
 ## Treason of Isengard on the map
 
 - **29 new animations for the Treason cards and figures,** on both screens: Mighty Shot's falling Nazgûl, the Riders of the Mark, Baruk Khazâd!, Samwise, the Silent Watchers, Laid Bare, the Gathering of Wolves and Orcs, Gríma's Whisperings, Éowyn, Faramir, Treebeard, Saruman striding into Orthanc and more
