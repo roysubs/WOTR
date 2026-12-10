@@ -280,7 +280,7 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 
 ## Lore everywhere
 
-- **Every Event card has its lore** on Shift+hover, now including the Warriors replacements, Fate of Erebor, Treason of Isengard and the Sieges Heroic Feat card
+- **Every Event card has its lore** on Shift+hover, now including the Warriors replacements, Fate of Erebor and Treason of Isengard
 - **The Three Rings, the One Ring and the Eye.** Shift+hover Vilya, Nenya or Narya (on the map, in the ring dialog, in the Preview Pane), the Fellowship counter (the One Ring while hidden, the Eye of Sauron once revealed) and the Corruption counter
 
 ## Dice you can read
