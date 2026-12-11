@@ -195,6 +195,7 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 
 ## History, bookmarks and saves
 
+- **Replay > Watch this game so far.** At any point, the current game plays back on the map with its Chronicle; Esc returns you to your board.
 - **Click a Chronicle line** in Statistics to see that moment on the board, or to open the full log replay paused right there: ideal for a judge or a game review.
 - **Bookmarks.** Name the moments that matter; they live in a small file beside the log, never in the log itself. **Zip with bookmarks** puts a game, its bookmarks and its stats in one file to send, and Load Game opens it directly.
 - **One Load Game, one Save Game** in the File menu (Ctrl+L, Ctrl+S), the old file dialogs a button away.
