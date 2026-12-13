@@ -46,7 +46,7 @@ load exactly as before.
 - **29 new animations for the Treason cards and figures,** on both screens: Mighty Shot's falling Nazgûl, the Riders of the Mark, Baruk Khazâd!, Samwise, the Silent Watchers, Laid Bare, the Gathering of Wolves and Orcs, Gríma's Whisperings, Éowyn, Faramir, Treebeard, Saruman striding into Orthanc and more
 - **Some stay while their card is on the table:** Where the Grey Ships Lie draws sea lanes round the coast from the Grey Havens, Feeding the Fires hangs smoke over Fangorn, and under Many Guises selecting Saruman rings every region he can reach
 - **Gollum, Gangrel Creature slinks** with a trail of creeping eyes. Type **anim toi all** to watch every one
-- **Faramir and Éowyn:** Faramir now counts as a Level 2 Companion while with the Fellowship, so he can be Guide or casualty and Gollum waits until the Companions have really gone. Éowyn adds her Leadership to her Army
+- **Faramir and Éowyn:** Faramir now counts as a Level 2 Companion while with the Fellowship, so he can be Guide or casualty and Gollum waits until the Companions have really gone. Éowyn adds her Leadership to her Army. When Faramir joins while Gollum is the Guide, Faramir takes over as Guide
 - **Network games:** the Hunt box now always opens on both screens (it could fail in Mordor after a casualty changed the Guide). On a Mac, the launcher now makes the bundled Java runnable after a fresh download
 
 ## War of the Jewels: a huge update (beta)
