@@ -46,9 +46,17 @@ load exactly as before.
 - **29 new animations for the Treason cards and figures,** on both screens: Mighty Shot's falling Nazgûl, the Riders of the Mark, Baruk Khazâd!, Samwise, the Silent Watchers, Laid Bare, the Gathering of Wolves and Orcs, Gríma's Whisperings, Éowyn, Faramir, Treebeard, Saruman striding into Orthanc and more
 - **Some stay while their card is on the table:** Where the Grey Ships Lie draws sea lanes round the coast from the Grey Havens, Feeding the Fires hangs smoke over Fangorn, and under Many Guises selecting Saruman rings every region he can reach
 - **Gollum, Gangrel Creature slinks** with a trail of creeping eyes. Type **anim toi all** to watch every one
+- **Faramir and Éowyn:** Faramir now counts as a Level 2 Companion while with the Fellowship, so he can be Guide or casualty and Gollum waits until the Companions have really gone. Éowyn adds her Leadership to her Army
 - **Network games:** the Hunt box now always opens on both screens (it could fail in Mordor after a casualty changed the Guide). On a Mac, the launcher now makes the bundled Java runnable after a fresh download
 
-## War of the Jewels: a sandbox for designers
+## War of the Jewels: a huge update (beta)
+
+- **hekmo's revised cards:** all 128 Event cards and the 23 champion and minion cards, with new titles in the hand
+- **New figures from hekmo,** used with their kind permission: champions, minions and armies each have their own miniatures, the armies on bases in their nation's colour. **View → War of the Jewels** brings back the War of the Ring figures
+- **A tidier, clearer board:** card slots like the War of the Ring ones, larger Strongholds, an Angband box, tracks and Political boxes that take only their own markers, and see-through Fate, Shadow, Guide and Quest boxes
+- **Easier to follow:** click an Army or a region and its border lights up, and units slide from the region they leave to the one they enter
+
+
 
 - **Try changes without touching the game's files.** Put a changed card, board or set-up file in **woj/sandbox**, under the same folders and name as in **woj**, and it lies over the original. Type **woj reload** to see it, **woj sandbox** to list it, **woj sandbox off** to go back to the standard game
 - **Two players stay in step:** on connecting, the two sandboxes are compared and both screens name any difference. **woj push** offers yours to your opponent, who sees the file list and chooses
