@@ -55,6 +55,11 @@ load exactly as before.
 - **New figures from hekmo,** used with their kind permission: champions, minions and armies each have their own miniatures, the armies on bases in their nation's colour. **View → War of the Jewels** brings back the War of the Ring figures
 - **A tidier, clearer board:** card slots like the War of the Ring ones, larger Strongholds, an Angband box, tracks and Political boxes that take only their own markers, and see-through Fate, Shadow, Guide and Quest boxes
 - **Easier to follow:** click an Army or a region and its border lights up, and units slide from the region they leave to the one they enter
+- **The Quest for the Silmarils:** Fate Tiles with their own Quest window (click the word **Silmaril** on its track to show or hide it), Silmaril tokens and Silmaril dice, and the three Silmarils set in the Iron Crown beside Angband. Beren starts on the Quest
+- **Champions:** the Champion deck reveals from **F5** or at Draw Cards, Champion tokens wait on the tracks, every character has a Details card, and the champion texts match the new cards
+- **The Hidden Kingdoms** start on the table with a soft glow round each realm, and the **Oath of Fëanor** has its own box: click it and read either side
+- **It explains itself:** hover the boxes, decks, tracks and dice for the rules, **Shift+hover** for the lore, and the help window and welcome tabs cover how the game plays
+- **Closer to hekmo's set-up:** armies named for their houses, set-up from hekmo's own layout, 7 Shadow dice, and no Maneuver Dice or terrain superiority
 
 
 
