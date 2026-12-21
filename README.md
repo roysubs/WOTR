@@ -41,7 +41,9 @@ load exactly as before.
 
 - **Take Casualties** opens a window with your figures: tick Eliminate, or Downgrade for an Elite, and the client moves the pieces
 - **Fix last roll** corrects a roll with the wrong number of dice. Dice you drop are set aside and come back unchanged if you add them again
-- **Stuck? Finish this battle by hand** closes the box for both players and leaves the board as it is
+- **Exit the box**, at its top right, closes it for both players and leaves the board as it is
+- **Casualties in order:** Pre-Combat and Post-Combat losses come off as they happen, the defender's attack first, and only the side that was hit is asked
+- **Faramir's Rangers and Rangers of the North** roll their three dice on screen, then the Shadow picks the casualties
 - **Treason of Isengard and The Wastes of the Witch-king:** many more cards and special rules now work on the table
 
 ## All the cards, during play
