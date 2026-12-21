@@ -37,6 +37,13 @@ load exactly as before.
 - **A new game on its own New Game tile,** a fan expansion for the Battle of the Five Armies: the wars of 2793 to 2799 on a tall hex map, with the tunnels and caves inside the mountains
 - **A playable table:** the starting set-up on the map, the generals as figures, both Tactical decks and the Event deck, the Fate and Year tracks, and the rules in the **?** menu. The rules are not enforced yet
 
+## Battles you can put right
+
+- **Take Casualties** opens a window with your figures: tick Eliminate, or Downgrade for an Elite, and the client moves the pieces
+- **Fix last roll** corrects a roll with the wrong number of dice. Dice you drop are set aside and come back unchanged if you add them again
+- **Stuck? Finish this battle by hand** closes the box for both players and leaves the board as it is
+- **Treason of Isengard and The Wastes of the Witch-king:** many more cards and special rules now work on the table
+
 ## All the cards, during play
 
 - **See every card an expansion adds** from its floating window: Treason of Isengard, The Fate of Erebor and The Wastes of the Witch-king
