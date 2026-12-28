@@ -26,6 +26,16 @@ load exactly as before.
 - **macOS may block it the first time** ("Apple could not verify"): the download is not signed by Apple. That page shows the way past it
 - **Mac and Linux downloads keep the launchers runnable,** and the launchers say why when the game cannot start
 
+## Play online with no VPN: the lobby
+
+- **The lobby is the front door.** **Multiplayer > Play or Watch Online** lists every public game, 2-player games and 3-4 player tables alike, with **Join** and **Watch** on each line, who is hosting, the game and expansions, the seats filled and how many are watching
+- **One button to find a game:** **Join any waiting game, or host one and wait** puts you in an open game, or hosts one for you if nobody is waiting
+- **Nothing to install and no router settings.** No ZeroTier, Hamachi or port forwarding: both clients connect out to a relay, as ordinary secure web traffic, so it also works from offices and hotels. A game you host is public unless you tick **Private game**; a private game gives a short room code to send to your opponent
+- **Watching is easy.** Press **Watch** on a game in the list. The host decides whether spectators are welcome and is asked to let each one in. A watcher sees the board, the dice and the chat, never a hand, and cannot move anything. If the game is not the one you have open, **Switch and watch** starts it for you
+- **3-4 player team tables** are hosted and joined from the same window, with one room code for the whole table
+- **Encrypted end to end.** The two clients agree a key between themselves, so the relay only carries what it cannot read: moves, chat and voice. Both screens show the same short safety code. Dice and hidden hands are protected between the two clients as in any direct game
+- **Direct connections are still there:** **VPN and other connection options** opens the address, ZeroTier, Tailscale, Hamachi, Radmin VPN and home network choices as before
+
 ## The Wastes of the Witch-king (beta)
 
 - **Vanali's fan expansion, new in the client:** Eriador comes alive, with Círdan, Halbarad, a new Strider, Dúnadan, the Witch-king, King of Angmar, Sharkey and the Last Prince, new Event cards, and Barrows. Find it under **New Game → Variants**, just above Treason of Isengard, with Lords, Warriors, Kings, Sieges, Cities and Éowyn each optional
