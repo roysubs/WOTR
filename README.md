@@ -36,6 +36,17 @@ load exactly as before.
 - **Encrypted end to end.** The two clients agree a key between themselves, so the relay only carries what it cannot read: moves, chat and voice. Both screens show the same short safety code. Dice and hidden hands are protected between the two clients as in any direct game
 - **Direct connections are still there:** **VPN and other connection options** opens the address, ZeroTier, Tailscale, Hamachi, Radmin VPN and home network choices as before
 
+## Help where you type, and a calmer screen
+
+- **Type ? in the chat** and the log says where to start: **c?** lists the combat commands, **h?** the Hunt commands and **??** every command. They are never sent to your opponent
+- **A menu for the log,** beside Search or with a right-click: copy all of it or just this turn, open it in a text editor, change its font and colours
+- **Banners when the game is about to be decided,** on both screens: the Ring-bearers on the last step of Mordor, the Shadow at 10 Victory Points or the Free Peoples at 4, and what has to happen next
+- **One box at a time for a card's Hunt tile:** the card's own window for the draw, then the Hunt box with the tile filled in, and a **Card rules** button to go back
+- **A Companion who leaves the Fellowship in a Hunt may move at once,** with the regions he can reach lit up on the map
+- **A horn for every Nation:** each Nation goes to war with its own sounds
+- **Just let me play** (Help → Getting Started) switches off every window that opens by itself when a game starts. The buttons over your hand are off unless you want them, and **battlebox** and **huntbox** in the chat switch those boxes off and on
+- **Smoother and steadier:** less work for the computer over a long session, shorter waits when an opponent's connection drops, Undo takes back a victory, and Java updates now work on a Mac
+
 ## The Wastes of the Witch-king (beta)
 
 - **Vanali's fan expansion, new in the client:** Eriador comes alive, with Círdan, Halbarad, a new Strider, Dúnadan, the Witch-king, King of Angmar, Sharkey and the Last Prince, new Event cards, and Barrows. Find it under **New Game → Variants**, just above Treason of Isengard, with Lords, Warriors, Kings, Sieges, Cities and Éowyn each optional
