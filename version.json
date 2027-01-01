@@ -9,7 +9,7 @@
   "javaAdvisory": "A security update for the bundled Java runtime is available (Java4Shell).",
   "fullVersion": "11.2.1088",
   "fullJarSig": "ea7ac09005f1ba2832ecea78a2e6bf605f4a0478995b39a71df83e70134def9fb66ee0f2461dd241929b352f187a0ce1288fcce3c5795562d4ddf58d853fb306",
-  "relay": "wss://taprig.com/wotr/relay",
+  "relay": "wss://wotr-relay.roysubs.workers.dev/wotr/relay",
   "assetsVersion": 33,
   "assetsCurrent": 37,
   "jarUrl": "https://github.com/roysubs/WOTR/releases/download/v11.2.2010/wotr.jar",
