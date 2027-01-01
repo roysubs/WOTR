@@ -65,6 +65,9 @@ load exactly as before.
 
 - **Both Armies in the Battle box:** a row of figures for each side shows who is left, and updates as casualties come off, so a covered Stronghold is no longer a mystery
 - **Take casualties with a click:** click the figures you lose in the Battle box, then **Casualties taken**. A red cross marks those that will all be gone, and a right-click takes one back. Your opponent sees the marks as you make them. The **Take Casualties** window is still there if you prefer it. All of this works at 3-4 player tables too, where everyone needs version 11.2.2008 or newer
+- **Combat cards are worked out for you.** The box applies what each card does to the dice, the number to hit, the Leadership and the hits, for both cards together, and says why: Cruel as Death, for example, makes the Combat roll hit on 4+. Where a card gives a choice (Words of Power, Out of the High Airs, Dread and Despair and others) it asks with buttons; the few effects it cannot settle are named, for you to apply
+- **Casualties with nothing to choose come off by themselves:** an Army of Regulars of one Nation takes certain hits without a click. Correct the roll and the figures are put right too
+- **A faster Battle box,** and a battle that survives a lost connection: after reconnecting, both boxes pick up the round where it was
 - **No illegal Combat cards:** a card whose "Play if" condition is not met is grey, and the refusal says why. The Leader re-roll never offers more dice than you rolled
 - **Onslaught and Relentless Assault:** choose the hits on your own Army, and the box offers the right dice. **Dreadful Spells** and **The Spirit of Mordor** ask the player who was hit for the losses
 - **Fewer clicks:** closing a battle also ends the action, a besieged defender stands and fights without being asked, and a siege offers Continue only when you can pay for it
