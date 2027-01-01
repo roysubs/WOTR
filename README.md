@@ -10,7 +10,7 @@ Edition is a nod to Rafamir: the first edition with his *Treason of Isengard*.
 
 ### ➜ **[Download the latest version](../../releases/latest)**
 
-Unzip and run: **Java is included** (Windows, macOS Intel and Apple Silicon, Linux x64),
+Unzip and run: **Java is included** (Windows, macOS 11 or later on Intel and Apple Silicon, Linux x64),
 nothing else to install. One download, works on every system. Your old logs and saved games
 load exactly as before.
 
@@ -191,7 +191,7 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 - **Make it yours.** Responsive Options in columns, a regrouped View menu, and Gandalf the White standing or on Shadowfax, whatever the game.
 - **All three expansions, one system.** Play LOME, WOME and KOME alone, in pairs, or all three at once, with every special die handled for you, each in a floating overlay that stays out of your way.
 - **End a game the right way.** When the game is over, both players agree the result and the clients swap hand keys automatically, so each side keeps a log that replays with every card showing, and the result goes into the statistics. Perfect for tournaments and reviews.
-- **No Java to install, on every system.** Built in, for Windows, macOS (Intel and Apple Silicon) and Linux. Download, unzip, run.
+- **No Java to install, on every system.** Built in, for Windows, macOS 11 or later (Intel and Apple Silicon) and Linux. Download, unzip, run.
 - **Watch it, and tell its story.** Replays with a replay bar and Ira mode, the Chronicle written for you turn by turn, full statistics, and one Reference window for every rule and card (Ctrl+/).
 - **Fair play, locked down.** Both serious exploits from V8 are closed, and a tampered client still can't cheat you: dice and draws can't be steered, forged Corruption tiles are caught, your hand is sealed with a key only you hold, and anything a dishonest copy sends is refused and logged.
 
@@ -232,6 +232,8 @@ Everything below is new in the Isengard Edition. Take the illustrated **Welcome 
 
 ## Rules the client now checks
 
+- **Leader re-rolls have the right number of dice,** also when you roll with Ctrl+1 to 5: the log says how many you may re-roll, and a roll with too many is refused before the dice are thrown
+- **Denethor's Folly in Kings of Middle-earth:** no Free Peoples Combat cards where Denethor is, unless he is Awakened
 - **Politics at the end of the action,** as the rules say: an attacked Nation moves on the Political Track once the action ends, so a battle is decided before a Nation goes to war.
 - **Armies and Characters move by the rules.** An Army moved with a Character die needs a Leader, Nazgûl or Character with it; Nazgûl and Minions flying alone never enter a Free Peoples Stronghold that is not besieged. Each gets a notice with Back out, or Keep it when a card allows.
 - **The Hunt Allocation by hand** keeps to the maximum (one die per Companion), and a Lesser Minion, Faction or Ruler die is always rolled, never allocated.
