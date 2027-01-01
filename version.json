@@ -1,10 +1,10 @@
 {
-  "version": "11.2.2006",
+  "version": "11.2.2009",
   "major": 11,
   "minor": 2,
-  "patch": 2006,
+  "patch": 2009,
   "build": 787,
-  "lastBuildTime": "2027-01-01T13:26:26Z",
+  "lastBuildTime": "2027-01-01T14:58:56Z",
   "minSafeJava": "21.0.12.1",
   "javaAdvisory": "A security update for the bundled Java runtime is available (Java4Shell).",
   "fullVersion": "11.2.1088",
@@ -16,9 +16,9 @@
   "pkgZipSha256": "0641a0797760e6a7a6401dfee476088abf5dae910e26f31354acb1cac925bb29",
   "pkgZipSig": "83d4c92884055458cae352a491f26802775fbbf5bf1189e7408ca73f0f4f00a8926583553a3d2309bd31a23e2bd98153d5a8208aa91936915ffac1c4d19df609",
   "pkgZipBytes": 570915001,
-  "jarUrl": "https://github.com/roysubs/WOTR/releases/download/v11.2.2006/wotr.jar",
-  "jarSha256": "7ce5ce8bcf8c8034264f27064db4669b4687b5d73feede899b978d89abd02984",
-  "jarSig": "ee55cbe5301a463618957004f73f410e0e41fe429808362fb91eb58c7f3627bfbc6ff5d90427098690fe816d3143386dd72228ece9c9c73c62355cc44c327706",
+  "jarUrl": "https://github.com/roysubs/WOTR/releases/download/v11.2.2009/wotr.jar",
+  "jarSha256": "87f88908168740ca2092c3d799ad64d44f8896b8df1218e4a0987a72a04588b9",
+  "jarSig": "06095123887e7ae07a1807e61c219cdb9b133aa4cce4284756c9a1748e183ca204f91cf6faffbffe70c0004b8885d5e9c629f91f515cffb8de9373789e5af604",
   "signKey": "302a300506032b657003210028f1c3faf2d154bcfe005002cfdbf61d1ea0d274d8675558a4c22d79c1ed3b02",
   "assetsVersion": 33
 }
