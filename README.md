@@ -64,7 +64,7 @@ load exactly as before.
 ## Battles you can put right
 
 - **Both Armies in the Battle box:** a row of figures for each side shows who is left, and updates as casualties come off, so a covered Stronghold is no longer a mystery
-- **Take casualties with a click:** click the figures you lose in the Battle box, then **Casualties taken**. A red cross marks those that will all be gone, and a right-click takes one back. The **Take Casualties** window is still there if you prefer it
+- **Take casualties with a click:** click the figures you lose in the Battle box, then **Casualties taken**. A red cross marks those that will all be gone, and a right-click takes one back. Your opponent sees the marks as you make them. The **Take Casualties** window is still there if you prefer it
 - **No illegal Combat cards:** a card whose "Play if" condition is not met is grey, and the refusal says why. The Leader re-roll never offers more dice than you rolled
 - **Onslaught and Relentless Assault:** choose the hits on your own Army, and the box offers the right dice. **Dreadful Spells** and **The Spirit of Mordor** ask the player who was hit for the losses
 - **Fewer clicks:** closing a battle also ends the action, a besieged defender stands and fights without being asked, and a siege offers Continue only when you can pay for it
