@@ -36,6 +36,7 @@ load exactly as before.
 - **Read your cards while you choose who starts at home:** that Lords of Middle-earth window, and three more at the start of a game, stay in front and no longer block the game.
 - **The Battle box opens again:** in 11.2.2017 to 11.2.2019 it could not open in any kind of game. Please update if you have one of those. A refused attack now also says why.
 - **Faster browser version:** it starts in about half the time, and zooming the map is much quicker. In the full client, an open battle uses about half the processor time.
+- **Card questions no longer block the game:** they stay on top while you read the map, your hand and the Preview Pane, then answer
 - **Smoother play in the browser:** the Reference pages (the Hunt, Combat, What's New and the rest) open in 2 to 3 seconds instead of about 25, and dragging an Army no longer stutters
 - **3-4 player tables:** the Battle box now works as in a 2-player game. Exact hits, Great Host, the cards that ask a player to choose, and casualties with nothing to choose are all handled there too. Everybody at a table needs 11.2.2019 or newer
 - **The right game opens for you.** Each expansion and variant has its own colour in the list. Join or watch a game that is not the one you have open, and the client offers to open it first
