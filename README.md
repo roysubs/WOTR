@@ -11,7 +11,7 @@ Edition is a nod to Rafamir: the first edition with his *Treason of Isengard*.
 ### ➜ **[Download the latest version](../../releases/latest)**
 
 Unzip and run: **Java is included** (Windows, macOS 11 or later on Intel and Apple Silicon, Linux x64),
-nothing else to install. One download, works on every system. Your old logs and saved games
+nothing else to install. One download, works on every system. (An older Intel Mac, macOS 10.12 to 10.15, needs one free extra: see `War of the Ring (Mac) - Catalina.txt` in the download.) Your old logs and saved games
 load exactly as before.
 
 **Download once, then it updates itself.** The game checks for a new version when it starts (and once a day while it is open) and offers it in a small window, never in the middle of a network game. Most updates are a **quick update of a few MB**: digitally signed, checked before use, and one click to restart onto the new version, with small card-text, picture and sound fixes riding along. Only when a version changes a lot of the game's pictures or sounds will it ask you for the full download again. It keeps its own built-in Java up to date too (**Help → Update bundled Java**), so security fixes such as the recent Java 21 one reach you without a new download.
@@ -32,6 +32,8 @@ load exactly as before.
 - **One button to find a game:** **Join any waiting game, or host one and wait** puts you in an open game, or hosts one for you if nobody is waiting
 - **Nothing to install and no router settings.** No ZeroTier, Hamachi or port forwarding: both clients connect out to a relay, as ordinary secure web traffic, so it also works from offices and hotels. A game you host is public unless you tick **Private game**; a private game gives a short room code to send to your opponent
 - **Watching is easy.** Press **Watch** on a game in the list. The host decides whether spectators are welcome and is asked to let each one in. A watcher sees the board, the dice and the chat, never a hand, and cannot move anything. Each battle opens in a **Battle view** of its own: both Armies with losses as they are marked, the Combat cards once revealed, both sides' rolls and whose move it is. The Hunt box shows too, to look at only. The gold dice in that view are the hits, with the Combat cards counted.
+- **Older Macs:** a new file in the game folder, `War of the Ring (Mac) - Catalina.txt`, shows how to play on macOS 10.12 to 10.15.
+- **Read your cards while you choose who starts at home:** that Lords of Middle-earth window, and three more at the start of a game, stay in front and no longer block the game.
 - **The Battle box opens again:** in 11.2.2017 to 11.2.2019 it could not open in any kind of game. Please update if you have one of those. A refused attack now also says why.
 - **Faster browser version:** it starts in about half the time, and zooming the map is much quicker. In the full client, an open battle uses about half the processor time.
 - **3-4 player tables:** the Battle box now works as in a 2-player game. Exact hits, Great Host, the cards that ask a player to choose, and casualties with nothing to choose are all handled there too. Everybody at a table needs 11.2.2019 or newer
